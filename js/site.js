@@ -7,7 +7,7 @@
  * Google Analytics 4: https://analytics.google.com/ → Measurement ID (G-XXXXXXXX)
  */
 (function () {
-  var ASSET_V = "20261216b";
+  var ASSET_V = "20261216c";
 
   // === Аналитика (официальный код Метрики) ===
   var YANDEX_METRIKA_ID = "110894233";
@@ -90,7 +90,7 @@
 
   /** Единый каталог релизов (новые сверху) */
   var RELEASES = [
-    { id: "buglan", title: "Новый год в сети (мини-альбом)", href: "buglan.html" },
+    { id: "buglan", title: "В сети (мини-альбом)", href: "buglan.html" },
     { id: "kod-plemeni", title: "Код племени (мини-альбом)", href: "kod-plemeni.html" },
     { id: "dyhanie-hanga", title: "Дыхание ханга", href: "dyhanie-hanga.html" },
     { id: "bud-v-hlam", title: "Будь в хлам", href: "bud-v-hlam.html" },
